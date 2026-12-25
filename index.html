@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tổng hợp mã giảm giá và ưu đãi mua sắm từ Shopee, Lazada và TikTok Shop.">
+  <title>Săn Mã Siêu Ngon | Mã giảm giá mỗi ngày</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Săn Mã Siêu Ngon - Trang chủ"><span class="brand-mark">%</span><span>SĂN MÃ <b>SIÊU NGON</b></span></a>
+    <nav aria-label="Danh mục sàn"><a href="#deals">Mã giảm giá</a><a href="#how">Cách sử dụng</a></nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">SĂN ƯU ĐÃI MỖI NGÀY</span>
+        <h1>Mua sắm thông minh.<br><em>Tiết kiệm nhiều hơn.</em></h1>
+        <p>Tổng hợp ưu đãi từ Shopee, Lazada và TikTok Shop tại một nơi.</p>
+        <a class="hero-button" href="#deals">Khám phá mã giảm giá <span>→</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true"><div class="ticket"><span>DEAL</span><strong>-50%</strong><small>ƯU ĐÃI HÔM NAY</small></div><div class="spark spark-one">✦</div><div class="spark spark-two">✦</div></div>
+    </section>
+
+    <section class="deals-section" id="deals">
+      <div class="section-heading"><div><span class="eyebrow">ĐỪNG BỎ LỠ</span><h2>Mã giảm giá nổi bật</h2></div><span id="result-count" class="result-count"></span></div>
+      <div class="toolbar">
+        <label class="search-box"><span>⌕</span><input id="search" type="search" placeholder="Tìm mã, tên ưu đãi hoặc sản phẩm..." autocomplete="off"></label>
+        <div class="filters" role="group" aria-label="Lọc theo sàn">
+          <button class="filter active" data-platform="all">Tất cả</button>
+          <button class="filter" data-platform="shopee">Shopee</button>
+          <button class="filter" data-platform="lazada">Lazada</button>
+          <button class="filter" data-platform="tiktok">TikTok Shop</button>
+        </div>
+      </div>
+      <div id="coupon-grid" class="coupon-grid" aria-live="polite"></div>
+      <p id="empty-state" class="empty-state" hidden>Không tìm thấy ưu đãi phù hợp. Hãy thử từ khóa khác.</p>
+    </section>
+
+    <section class="how-section" id="how">
+      <span class="eyebrow">MUA SẮM DỄ DÀNG</span><h2>Cách sử dụng mã</h2>
+      <div class="steps"><article><span>01</span><h3>Chọn ưu đãi</h3><p>Tìm mã phù hợp với sản phẩm và điều kiện đơn hàng.</p></article><article><span>02</span><h3>Sao chép mã</h3><p>Nhấn nút sao chép để lưu mã voucher.</p></article><article><span>03</span><h3>Mở gian hàng</h3><p>Nhấn nút nhận ưu đãi, áp dụng mã khi thanh toán nếu còn hiệu lực.</p></article></div>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#top"><span class="brand-mark">%</span><span>SĂN MÃ <b>SIÊU NGON</b></span></a><p>Ưu đãi được tổng hợp để bạn tham khảo. Vui lòng kiểm tra điều kiện và thời hạn trên nền tảng bán hàng trước khi đặt mua.</p><small>© <span id="year"></span> Săn Mã Siêu Ngon.</small></footer>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="coupons.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
