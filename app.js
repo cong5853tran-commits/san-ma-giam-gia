@@ -22,7 +22,7 @@ function render(){
     <div class="card-top"><span class="platform ${escapeHtml(c.platform)}">${escapeHtml(names[c.platform]||'Ưu đãi')}</span><span class="status">Có thể áp dụng</span></div>
     <div class="discount">${escapeHtml(c.discount)}</div><h3>${escapeHtml(c.title)}</h3>
     <p class="description">${escapeHtml(c.description)}</p>
-    <div class="code-row"><span class="code">${escapeHtml(c.code)}</span><button class="copy-btn" data-copy="${escapeHtml(c.code)}">Sao chép</button></div>
+    ${c.code ? `<div class="code-row"><span class="code">${escapeHtml(c.code)}</span><button class="copy-btn" data-copy="${escapeHtml(c.code)}">Sao chép</button></div>` : ''}
     <a class="claim-btn" href="${escapeHtml(c.affiliateUrl)}" target="_blank" rel="nofollow sponsored noopener">Xem ưu đãi →</a>
     <div class="expiry">Ngày hết hạn khai báo: ${escapeHtml(c.expires||'Kiểm tra trên sàn')}</div>
   </article>`).join('');
